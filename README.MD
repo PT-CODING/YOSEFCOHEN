@@ -11,8 +11,8 @@
 - **Languages:** Python, Java, JavaScript, HTML, CSS, SQL, Bash, C  
 - **Web Development:** HTML, CSS, JavaScript, React, Node.js  
 - **App Development:** Android Studio, APK, Java/Kotlin  
-- **Cybersecurity & Pentesting:** RAT (educational use only), Penetration Testing, Metasploit, Burp Suite, Nmap, Wireshark  
-- **Additional Tools:** Git, GitHub, Linux, Docker, API Development  
+- **Cybersecurity & Pentesting:** RAT (educational use only), Penetration Testing, Metasploit, Burp Suite, Nmap, Wireshark , And many More.
+- **Additional Tools:** Git, GitHub, Linux,  Docker, API Development  
 
 ---
 
