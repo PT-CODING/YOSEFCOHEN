@@ -8,7 +8,7 @@
 ---
 
 ## 🛠 Programming Languages & Tools:
-- **Languages:** Python, Java, JavaScript, HTML, CSS, SQL, Bash, C  
+- **Languages:** Python, Java, JavaScript, HTML, CSS, SQL, Bash, C  , C++ , Assymbly , Bash , And More...
 - **Web Development:** HTML, CSS, JavaScript, React, Node.js  
 - **App Development:** Android Studio, APK, Java/Kotlin  
 - **Cybersecurity & Pentesting:** RAT (educational use only), Penetration Testing, Metasploit, Burp Suite, Nmap, Wireshark , And many More.
